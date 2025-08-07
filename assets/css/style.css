@@ -1,18 +1,3 @@
-/*-----------------------------------*\
- * #style.css
-\*-----------------------------------*/
-
-/**
- * copyright 2022 codewithsadee
- */
-
-
-
-
-
-/*-----------------------------------*\
- * #CUSTOM PROPERTY
-\*-----------------------------------*/
 
 :root {
 
@@ -689,7 +674,10 @@ h3 > a { color: inherit; }
   gap: 40px;
 }
 
-.footer .logo { margin-bottom: 20px; }
+.footer .logo { 
+  margin-bottom: 20px;
+  
+ }
 
 .footer-text {
   line-height: 1.6;
